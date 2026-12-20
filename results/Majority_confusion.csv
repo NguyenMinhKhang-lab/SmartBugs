@@ -1,0 +1,10 @@
+,access_control,arithmetic,bad_randomness,denial_of_service,front_running,other,reentrancy,time_manipulation,unchecked_low_level_calls
+access_control,0,0,0,0,0,0,0,0,18
+arithmetic,0,0,0,0,0,0,0,0,15
+bad_randomness,0,0,0,0,0,0,0,0,8
+denial_of_service,0,0,0,0,0,0,0,0,6
+front_running,0,0,0,0,0,0,0,0,4
+other,0,0,0,0,0,0,0,0,3
+reentrancy,0,0,0,0,0,0,0,0,30
+time_manipulation,0,0,0,0,0,0,0,0,5
+unchecked_low_level_calls,0,0,0,0,0,0,0,0,51

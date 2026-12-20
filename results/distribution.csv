@@ -1,0 +1,11 @@
+label,count
+unchecked_low_level_calls,52
+reentrancy,31
+access_control,18
+arithmetic,15
+bad_randomness,8
+denial_of_service,6
+time_manipulation,5
+front_running,4
+other,3
+short_addresses,1
