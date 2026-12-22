@@ -1,7 +1,7 @@
 # Thực nghiệm phân loại lỗ hổng Smart Contract
 
 ## Chạy trong VS Code (Python 3.11 trở lên)
-1. Giải nén ZIP, mở thư mục SmartBugs_Research trong VS Code.
+1. Giải nén ZIP, mở thư mục SmartBugs trong VS Code.
 2. Terminal: `python -m venv .venv`
 3. Windows PowerShell: ` .\.venv\Scripts\python.exe -m pip install -r requirements.txt`
 4. Chạy: `.\.venv\Scripts\python.exe main.py`
